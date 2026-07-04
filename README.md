@@ -16,7 +16,7 @@ pandas-powered analysis, insights, and Plotly charts back in a chat UI.
 datanova/
 ├── backend/
 │   ├── app/
-│   │   ├── agents/          # Single AI analyst agent
+│   │   ├── agents/          # AI agents
 │   │   ├── routes/          # FastAPI routers (upload, analyze, health)
 │   │   ├── services/        # Pandas + dataset storage helpers
 │   │   ├── config.py
